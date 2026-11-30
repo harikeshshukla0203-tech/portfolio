@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harikesh Shukla — Aspiring Software Developer. Explore skills, projects and contact details." />
+  <title>Harikesh Shukla | Aspiring Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Harikesh Shukla home"><span class="brand-mark">H</span> harikesh<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact me <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Harikesh<br><span>Shukla.</span></h1>
+        <h2>Aspiring <span class="accent">Software Developer</span></h2>
+        <p class="hero-text">I’m building my foundation in software development, one project at a time. I enjoy learning how technology works and turning ideas into useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 India</span><span class="meta-separator"></span><span>Learning • Building • Growing</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative developer illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
+          <div class="code-lines">
+            <p><b>const</b> developer = {</p>
+            <p class="indent"><span>name:</span> <em>'Harikesh'</em>,</p>
+            <p class="indent"><span>role:</span> <em>'Software Developer'</em>,</p>
+            <p class="indent"><span>mindset:</span> <em>'Always learning'</em>,</p>
+            <p class="indent"><span>build:</span> <strong>true</strong></p>
+            <p>};</p>
+            <p class="code-comment">// turning ideas into code ✦</p>
+          </div>
+          <div class="code-footer"><span class="tiny-pulse"></span> Available for learning opportunities</div>
+        </div>
+        <div class="floating-chip chip-html">〈/〉 HTML</div>
+        <div class="floating-chip chip-css">✳ CSS</div>
+        <div class="floating-chip chip-js">JS</div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro"><p class="large-copy">Curious mind.<br><span>Builder in progress.</span></p></div>
+        <div class="about-content">
+          <p>I’m Harikesh Shukla, an aspiring software developer at the beginning of my tech journey. I’m currently strengthening my programming fundamentals and exploring how to create clean, helpful and user-friendly applications.</p>
+          <p>I believe consistent practice and building small projects are the best ways to grow. My goal is to keep learning, collaborate with others and become a skilled software developer.</p>
+          <div class="info-pills"><span>Problem solving</span><span>Continuous learning</span><span>Teamwork</span></div>
+          <div class="education-note"><span class="note-icon">✦</span><div><b>Education</b><small>Add your college, course and graduation year here.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">02 / SKILLS</p><h2>Tools I'm <span>learning.</span></h2><p class="section-subtitle">A growing toolkit — I'll keep adding as I learn and build.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon orange">5</div><h3>HTML</h3><p>Page structure & semantic markup</p><span class="skill-level">FOUNDATION</span></article>
+          <article class="skill-card"><div class="skill-icon blue">✳</div><h3>CSS</h3><p>Layouts, styling & responsive design</p><span class="skill-level">FOUNDATION</span></article>
+          <article class="skill-card"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>Programming basics & interactivity</p><span class="skill-level">LEARNING</span></article>
+          <article class="skill-card"><div class="skill-icon green">⌘</div><h3>Git & GitHub</h3><p>Version control & code hosting</p><span class="skill-level">LEARNING</span></article>
+        </div>
+        <p class="small-note">Tip: Keep this section honest. Add a skill only when you can explain or demonstrate it.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading project-heading"><div><p class="section-kicker">03 / PROJECTS</p><h2>Things I'm <span>building.</span></h2></div><p class="section-subtitle">A few beginner-friendly project ideas to build, improve and showcase.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-visual visual-one"><div class="mini-window"><div class="mini-bar"></div><div class="task-row"><span></span><i></i></div><div class="task-row"><span></span><i></i></div><div class="task-row"><span></span><i></i></div><div class="mini-add">+</div></div><span class="project-number">01</span></div><div class="project-info"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>To-Do List App</h3><p>A simple task manager where users can add, complete and remove daily tasks.</p><span class="project-status">STARTER PROJECT IDEA</span></div></article>
+        <article class="project-card"><div class="project-visual visual-two"><div class="calc-window"><div class="calc-screen">123 + 45</div><div class="calc-keys"><i>7</i><i>8</i><i>9</i><i>÷</i><i>4</i><i>5</i><i>6</i><i>×</i><i>1</i><i>2</i><i>3</i><i>−</i><i>0</i><i>.</i><i>=</i><i>+</i></div></div><span class="project-number">02</span></div><div class="project-info"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>Calculator</h3><p>A responsive calculator to practice JavaScript logic and event handling.</p><span class="project-status">STARTER PROJECT IDEA</span></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><div class="portfolio-preview"><div class="preview-nav"></div><div class="preview-title"></div><div class="preview-title short"></div><div class="preview-button"></div><div class="preview-blocks"><i></i><i></i><i></i></div></div><span class="project-number">03</span></div><div class="project-info"><div class="project-tags"><span>HTML</span><span>CSS</span></div><h3>Personal Portfolio</h3><p>This portfolio website — customize it, publish it and keep improving it.</p><span class="project-status">CURRENT WEBSITE</span></div></article>
+      </div>
+      <p class="projects-disclaimer">These are starter ideas, not claims of completed work. Update each card with your real project and GitHub/demo link after you build it.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="section-kicker">04 / CONTACT</p><h2>Let's build<br><span>something useful.</span></h2><p class="contact-copy">Have a learning opportunity, project idea or feedback? I'd be happy to connect.</p></div>
+        <div class="contact-card"><p class="contact-label">GET IN TOUCH</p><a class="contact-link" href="mail to:harikeshshukla0203@gmail.com">harikeshshukla0203@gmail.com <span>↗</span></a><div class="contact-divider"></div><p class="contact-label">FIND ME ONLINE</p><a class="social-link" href="https://www.linkedin.com/in/harikesh-shukla-3606a5388?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="social-link" href="https://github.com/harikeshshukla0203-tech" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><p class="replace-note">Replace these with your real profile links and email.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">H</span> harikesh<span class="brand-dot">.</span></a><p>Designed & built by Harikesh Shukla</p><p>© <span id="year"></span> All rights reserved.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
